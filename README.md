@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Radhika Vadar 👋
 
-<!--
-**Radhikavadar20/Radhikavadar20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate | Aspiring Data Engineer
 
-Here are some ideas to get you started:
+I'm passionate about Data Engineering, Data Analytics, and building real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- Python
+- SQL & PostgreSQL
+- Power BI
+- PySpark
+- Apache Kafka
+- Azure Blob Storage (Azurite)
+
+### 🚀 Featured Project
+**Banking Transaction Analytics and Fraud Detection**
+- Built a Bronze-Silver-Gold ETL pipeline.
+- Used Python, PostgreSQL, PySpark, Kafka and Azurite.
+- Created analytics outputs and a Power BI dashboard.
+
+[View My Project](https://github.com/Radhikavadar20/Banking-Transaction-Analytics)
+
+### 🎯 Career Goal
+Looking for an opportunity as a **Fresher Data Engineer** where I can learn, contribute, and grow.
+
+### 📫 Connect With Me
+Email: Radhikasvadar2010@gmail.com
